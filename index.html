@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="version" content="v28">
+<meta name="version" content="v29">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -942,7 +942,7 @@ body {
   <div class="dest-overlay"></div>
   <div class="dest-content">
     <span class="dest-icon">✈️</span><span class="dest-name">Departure &mdash; Collins</span>
-    <div class="dest-dates">2 February &middot; Zanzibar &rarr; Dubai</div>
+    <div class="dest-dates">2 February &middot; Zanzibar &rarr; Dar es Salaam &rarr; Dubai</div>
   </div>
 
   <div class="dest-chevron">▼</div>
@@ -952,8 +952,9 @@ body {
 <div class="day-card" id="day27"><div class="day-header" onclick="toggleDay(this)"><div><div class="day-num">Day 27 &mdash; Departure</div><div class="day-title">Zanzibar &rarr; Dubai</div><div class="day-date">Tuesday 2 February</div></div><div class="chevron">▼</div></div><div class="day-body">
     <div class="alert warning">Group splits: Collins to Dubai, Lakes &amp; Simpsons to JNB (see Johannesburg 2/2).</div>
     <div class="timeline-item"><div class="timeline-time">~07:30</div><div class="timeline-content"><div class="activity">All 6 transfer to Zanzibar Airport</div><div class="notes">60&ndash;75 min. Share minibus.</div></div></div>
-    <div class="section-header">Collins &mdash; FlyDubai to Dubai</div>
-    <div class="timeline-item"><div class="timeline-time">TBC</div><div class="timeline-content"><div class="activity">FlyDubai: ZNZ &rarr; Dubai <span class="badge tobook">To Book</span></div><div class="notes">Likely FZ1260 dep 08:00 arr 14:35. May need booking direct now rather than via staff travel &mdash; checking with Paul. Visiting Paul, Emily &amp; grandchildren.</div></div></div>
+    <div class="section-header">Collins &mdash; via Dar es Salaam to Dubai</div>
+    <div class="timeline-item"><div class="timeline-time">10:45&ndash;11:15</div><div class="timeline-content"><div class="activity">Precision Air PW421: ZNZ &rarr; Dar es Salaam <span class="badge confirmed">Booked</span></div><div class="notes">Economy, 30 min. Seats together. Flight Network order 1163-364-523, £66.81 for both. E-ticket numbers to follow from Flight Network.</div></div></div>
+    <div class="timeline-item"><div class="timeline-time">15:25&ndash;21:50</div><div class="timeline-content"><div class="activity">Emirates EK726: Dar es Salaam &rarr; Dubai <span class="badge confirmed">Confirmed</span></div><div class="notes">Staff tickets via Paul, confirmed seats (not standby). About 4 hours at DAR. Visiting Paul, Emily &amp; grandchildren.</div></div></div>
 </div></div>
 
 </div></div>
@@ -1368,10 +1369,10 @@ const TRIP_DATA = {
     {
       section: "Return Flights",
       date: "2 February",
-      route: ["ZNZ", "DXB"],
-      details: ["FlyDubai &middot; Collins only", "Likely FZ1260 dep 08:00, arr Dubai 14:35", "May need direct booking now rather than staff travel — checking with Paul"],
-      status: "To Book",
-      badge: "tobook"
+      route: ["ZNZ", "DAR", "DXB"],
+      details: ["Precision Air PW421 + Emirates EK726 &middot; Collins only", "ZNZ 10:45&rarr;DAR 11:15 &middot; Flight Network 1163-364-523, £66.81", "DAR 15:25&rarr;DXB 21:50 &middot; Emirates staff tickets via Paul, confirmed"],
+      status: "Confirmed",
+      badge: "confirmed"
     },
     {
       section: "Return Flights",
