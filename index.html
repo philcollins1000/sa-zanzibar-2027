@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="version" content="v31">
+<meta name="version" content="v32">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -626,8 +626,9 @@ body {
   </div>
   <div class="day-body">
     <div class="alert warning">Three couples arrive via different routes today.</div>
-    <div class="section-header">Collins &mdash; Emirates via Dubai</div>
-    <div class="timeline-item"><div class="timeline-time">TBC</div><div class="timeline-content"><div class="activity">Arrive Cape Town International <span class="badge tobook">To Book</span></div><div class="notes">Emirates via Dubai. Staff/family ticket via Paul &mdash; can't be booked until inside the 3-month window (~early Oct 2026).</div></div></div>
+    <div class="section-header">Collins &mdash; Emirates via Birmingham and Dubai</div>
+    <div class="timeline-item"><div class="timeline-time">TBC</div><div class="timeline-content"><div class="activity">Emirates: Birmingham &rarr; Dubai <span class="badge confirmed">Ticketed</span></div><div class="notes">Staff tickets via Paul. Phil BKNEV7, Dawn L8FIWF. Birmingham chosen over Heathrow for availability.</div></div></div>
+    <div class="timeline-item"><div class="timeline-time">TBC</div><div class="timeline-content"><div class="activity">Emirates: Dubai &rarr; Cape Town International <span class="badge tobook">To Book</span></div><div class="notes">Staff tickets via Paul, still waiting on this leg.</div></div></div>
     <div class="timeline-item"><div class="timeline-time">+30m</div><div class="timeline-content"><div class="activity">Uber to Winchester Hotel</div><div class="notes">25&ndash;30 min drive to Sea Point.</div></div></div>
     <div class="timeline-item"><div class="timeline-time">14:00</div><div class="timeline-content"><div class="activity">Check in <span class="badge confirmed">Confirmed</span></div><div class="notes">Ref 6932301370. King bed.</div></div></div>
     <div class="section-header">Lakes & Simpsons &mdash; Qatar via Doha &amp; JNB</div>
@@ -954,7 +955,7 @@ body {
     <div class="timeline-item"><div class="timeline-time">~07:30</div><div class="timeline-content"><div class="activity">All 6 transfer to Zanzibar Airport</div><div class="notes">60&ndash;75 min. Share minibus.</div></div></div>
     <div class="section-header">Collins &mdash; via Dar es Salaam to Dubai</div>
     <div class="timeline-item"><div class="timeline-time">10:45&ndash;11:15</div><div class="timeline-content"><div class="activity">Precision Air PW421: ZNZ &rarr; Dar es Salaam <span class="badge confirmed">Booked</span></div><div class="notes">Economy, 30 min. Seats together. Flight Network order 1163-364-523, £66.81 for both. E-ticket numbers to follow from Flight Network.</div></div></div>
-    <div class="timeline-item"><div class="timeline-time">15:25&ndash;21:50</div><div class="timeline-content"><div class="activity">Emirates EK726: Dar es Salaam &rarr; Dubai <span class="badge confirmed">Confirmed</span></div><div class="notes">Staff tickets via Paul, confirmed seats (not standby). About 4 hours at DAR. Visiting Paul, Emily &amp; grandchildren.</div></div></div>
+    <div class="timeline-item"><div class="timeline-time">15:25&ndash;21:50</div><div class="timeline-content"><div class="activity">Emirates EK726: Dar es Salaam &rarr; Dubai <span class="badge confirmed">Confirmed</span></div><div class="notes">Staff tickets via Paul, confirmed seats (not standby). Phil DPYNNW, Dawn QHNBYW. About 4 hours at DAR. Visiting Paul, Emily &amp; grandchildren. Home later on Emirates Dubai &rarr; Birmingham (Phil BIN4QK/BYGM7N, Dawn PQ6CR2).</div></div></div>
 </div></div>
 
 </div></div>
@@ -1321,9 +1322,9 @@ const TRIP_DATA = {
     {
       section: "Long-Haul Flights",
       date: "6–7 January 2027",
-      route: ["LHR", "DXB", "CPT"],
-      details: ["Emirates &middot; Collins only", "Staff/family tickets via Paul", "💷 ~£2,900 estimate for both (Dawn ~£2,000, Phil ~£900), covers the EK726 return too. Final figure not yet known"],
-      status: "To Book",
+      route: ["BHX", "DXB", "CPT"],
+      details: ["Emirates &middot; Collins only", "Staff tickets via Paul", "BHX&rarr;DXB ticketed: Phil BKNEV7, Dawn L8FIWF", "DXB&rarr;CPT still to book", "💷 BHX&rarr;DXB £1,286.60 for both (Phil AED 2,525 = £532.57, Dawn AED 3,575 = £754.03), paid to Paul 3 Dec 2026 at 4.741 AED to the £. DXB&rarr;CPT cost not yet known"],
+      status: "DXB&rarr;CPT To Book",
       badge: "tobook"
     },
     {
@@ -1370,7 +1371,7 @@ const TRIP_DATA = {
       section: "Return Flights",
       date: "2 February",
       route: ["ZNZ", "DAR", "DXB"],
-      details: ["Precision Air PW421 + Emirates EK726 &middot; Collins only", "ZNZ 10:45&rarr;DAR 11:15 &middot; Flight Network 1163-364-523", "💷 PW421 £66.81 for both &middot; EK726 in the Emirates estimate on 6&ndash;7 Jan", "DAR 15:25&rarr;DXB 21:50 &middot; Emirates staff tickets via Paul, confirmed"],
+      details: ["Precision Air PW421 + Emirates EK726 &middot; Collins only", "ZNZ 10:45&rarr;DAR 11:15 &middot; Flight Network 1163-364-523", "💷 PW421 £66.81 for both &middot; EK726 £839.45 for both (Phil DPYNNW AED 1,465 = £308.99, Dawn QHNBYW AED 2,515 = £530.46)", "Later home DXB&rarr;BHX: Phil BIN4QK/BYGM7N £285.79, Dawn PQ6CR2 £545.22", "DAR 15:25&rarr;DXB 21:50 &middot; Emirates staff tickets via Paul, confirmed"],
       status: "Confirmed",
       badge: "confirmed"
     },
@@ -1572,7 +1573,7 @@ const TRIP_DATA = {
 
   payments: [
     { date: "✅ 22 Feb 2026", description: "W-Collection Franschhoek — 50% deposit PAID (R14,391 / ~£665)" },
-    { date: "1 Dec 2026", description: "W-Collection Franschhoek — balance due (R14,391 / ~£665)" },
+    { date: "✅ 2 Dec 2026", description: "W-Collection Franschhoek — balance PAID (R14,391 = £657.88 + £5 bank fee)" },
     { date: "22 Nov 2026", description: "The Mora auto-charge (US$16,783)" },
     { date: "5 Dec 2026", description: "Leopard Hills balance (~R321,552) + Federal Air — deposit confirmed, balance due" },
     { date: "11 Dec 2026", description: "Last free cancellation for Franschhoek" },
