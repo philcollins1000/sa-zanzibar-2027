@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="version" content="v35">
+<meta name="version" content="v36">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1177,6 +1177,7 @@ body {
 
 <div class="info-card">
   <h3>Cost Summary (per couple, excl. long-haul)</h3>
+  <p style="font-size:0.85em;opacity:0.8">Actual invoices and payments, 4 Dec 2026. Paid items are what was actually paid in sterling. Unpaid rand and dollar items at today&rsquo;s rate (R22.52 / US$1.30 to &pound;1).</p>
   <div id="costs-container"></div>
 </div>
 
@@ -1220,7 +1221,7 @@ const TRIP_DATA = {
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hct" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a6b8a"/><stop offset="100%" stop-color="#1abc9c"/></linearGradient></defs><rect fill="url(#hct)" width="400" height="100"/><path d="M0 60 Q50 45 100 55 Q150 65 200 50 Q250 40 300 55 Q350 65 400 50 L400 100 L0 100Z" fill="#2c3e50" opacity="0.4"/><circle cx="350" cy="22" r="14" fill="#f39c12" opacity="0.5"/></svg>`,
       details: [
         { label: "Rooms", value: "3 x Loft Rooms (breakfast incl.)" },
-        { label: "Cost", value: "£1,443 per couple" },
+        { label: "Cost", value: "£1,400 per couple (R31,520, charged 31 Dec, at today's rate)" },
         { label: "Booking Ref", value: "#6932301370 · PIN: 0490" },
         { label: "Status", value: "Confirmed", badge: "confirmed" },
         { label: "Check-in", value: "14:00 · Check-out: 11:00" },
@@ -1234,9 +1235,9 @@ const TRIP_DATA = {
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hfh" x1="0" y1="0" x2="1" y2="0.5"><stop offset="0%" stop-color="#2d5016"/><stop offset="100%" stop-color="#b8860b"/></linearGradient></defs><rect fill="url(#hfh)" width="400" height="100"/><path d="M0 55 Q60 45 120 58 Q180 65 240 52 Q300 45 360 56 L400 50 L400 100 L0 100Z" fill="#4a7c1e" opacity="0.4"/><g fill="#2d5016" opacity="0.3"><rect x="40" y="50" width="2" height="20"/><rect x="80" y="45" width="2" height="25"/><rect x="120" y="48" width="2" height="22"/><rect x="160" y="52" width="2" height="18"/><rect x="200" y="46" width="2" height="24"/><rect x="240" y="50" width="2" height="20"/><rect x="280" y="44" width="2" height="26"/><rect x="320" y="49" width="2" height="21"/><rect x="360" y="47" width="2" height="23"/></g></svg>`,
       details: [
         { label: "Villas", value: "1 x 2-Bed Mountain View + 1 x 1-Bed Village View" },
-        { label: "Cost", value: "~£444 per couple (R28,782 total)" },
+        { label: "Cost", value: "£441 per couple (£1,324 paid in total)" },
         { label: "Booking Ref", value: "#6788696285 · PIN: 9019 · Invoice: 2121" },
-        { label: "Status", value: "Deposit Paid", badge: "confirmed" },
+        { label: "Status", value: "Paid in full", badge: "confirmed" },
         { label: "Check-in", value: "14:00 · Check-out: 11:00" },
         { label: "Contact", value: "Esme · +27 78 513 7808", link: { type: "tel", href: "+27785137808" } }
       ]
@@ -1248,9 +1249,9 @@ const TRIP_DATA = {
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hsd" x1="0" y1="0" x2="1" y2="0.8"><stop offset="0%" stop-color="#c0792a"/><stop offset="100%" stop-color="#8b6914"/></linearGradient></defs><rect fill="url(#hsd)" width="400" height="100"/><circle cx="360" cy="20" r="16" fill="#f39c12" opacity="0.6"/><path d="M0 60 Q100 50 200 62 Q300 70 400 55 L400 100 L0 100Z" fill="#8b6508" opacity="0.35"/><g fill="#5d4e37" opacity="0.25"><path d="M100 55 L103 25 L108 32 L112 10 L116 32 L121 25 L124 55Z"/><path d="M250 58 L252 35 L255 40 L258 28 L261 40 L264 35 L266 58Z"/></g></svg>`,
       details: [
         { label: "Lodge", value: "Mountain Lodge — Exclusive for 6" },
-        { label: "Cost", value: "£2,494 per couple" },
+        { label: "Cost", value: "£2,419 per couple (£7,257 paid, incl. road transfers from JNB)" },
         { label: "Includes", value: "All meals, drinks, 2 game drives/day" },
-        { label: "Status", value: "Deposit Paid", badge: "pending" },
+        { label: "Status", value: "Paid in full", badge: "confirmed" },
         { label: "Contact", value: "Wayne · wayne@sediba.com", link: { type: "mailto", href: "wayne@sediba.com" } }
       ]
     },
@@ -1261,7 +1262,7 @@ const TRIP_DATA = {
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hss" x1="0" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#1a4a1a"/><stop offset="100%" stop-color="#8b6914"/></linearGradient></defs><rect fill="url(#hss)" width="400" height="100"/><path d="M0 55 Q80 45 160 58 Q240 65 320 50 Q360 45 400 55 L400 100 L0 100Z" fill="#1a3a1a" opacity="0.4"/><g fill="#0d2a0d" opacity="0.3"><path d="M80 50 L83 20 L88 28 L92 5 L96 28 L101 20 L104 50Z"/><path d="M220 52 L222 28 L225 33 L228 18 L231 33 L234 28 L236 52Z"/><path d="M340 48 L342 25 L346 30 L349 15 L352 30 L356 25 L358 48Z"/></g></svg>`,
       details: [
         { label: "Suites", value: "3 x Luxury Suites" },
-        { label: "Cost", value: "£6,070 per couple" },
+        { label: "Cost", value: "£7,637 per couple incl. Federal Air (R171,382; deposit paid, balance R433,758 due now)" },
         { label: "Includes", value: "All meals, premium drinks, game drives, Federal Air flights" },
         { label: "Ref", value: "LH019197" },
         { label: "Status", value: "Deposit Confirmed", badge: "confirmed" },
@@ -1275,7 +1276,7 @@ const TRIP_DATA = {
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hjb" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1a3e"/><stop offset="100%" stop-color="#4a3070"/></linearGradient></defs><rect fill="url(#hjb)" width="400" height="100"/><g fill="#3a4a7a" opacity="0.4"><rect x="40" y="30" width="16" height="45" rx="1"/><rect x="65" y="20" width="12" height="55" rx="1"/><rect x="90" y="35" width="18" height="40" rx="1"/><rect x="130" y="25" width="14" height="50" rx="1"/><rect x="170" y="32" width="20" height="43" rx="1"/><rect x="220" y="22" width="12" height="53" rx="1"/><rect x="260" y="28" width="16" height="47" rx="1"/><rect x="300" y="35" width="22" height="40" rx="1"/><rect x="340" y="25" width="14" height="50" rx="1"/></g></svg>`,
       details: [
         { label: "Rooms", value: "3 x Standard Room" },
-        { label: "Cost", value: "£101 per couple" },
+        { label: "Cost", value: "£101 per couple (paid)" },
         { label: "Booking Ref", value: "#5607174646 · PIN: 3006" },
         { label: "Status", value: "Paid & Confirmed", badge: "confirmed" },
         { label: "Check-in", value: "15:00 · Check-out: 11:00" },
@@ -1290,7 +1291,7 @@ const TRIP_DATA = {
       details: [
         { label: "Suites", value: "3 x Superior Junior Suite King, Ocean View" },
         { label: "Board", value: "Luxury All Inclusive" },
-        { label: "Cost", value: "£4,141 per couple" },
+        { label: "Cost", value: "£4,346 per couple (paid) + US$100 city tax at the hotel" },
         { label: "Booking Ref", value: "#6932349660 · PIN: 6279" },
         { label: "Status", value: "Confirmed", badge: "confirmed" },
         { label: "Contact", value: "+255 773 301 038", link: { type: "tel", href: "+255773301038" } }
@@ -1303,7 +1304,7 @@ const TRIP_DATA = {
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hjr" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1a3e"/><stop offset="100%" stop-color="#4a3070"/></linearGradient></defs><rect fill="url(#hjr)" width="400" height="100"/><g fill="#3a4a7a" opacity="0.4"><rect x="50" y="32" width="16" height="43" rx="1"/><rect x="75" y="22" width="12" height="53" rx="1"/><rect x="100" y="38" width="18" height="37" rx="1"/><rect x="140" y="27" width="14" height="48" rx="1"/><rect x="180" y="34" width="20" height="41" rx="1"/><rect x="230" y="24" width="12" height="51" rx="1"/><rect x="270" y="30" width="16" height="45" rx="1"/><rect x="310" y="37" width="22" height="38" rx="1"/><rect x="350" y="27" width="14" height="48" rx="1"/></g></svg>`,
       details: [
         { label: "Rooms", value: "2 x Standard Room (4 adults)" },
-        { label: "Cost", value: "£106 per couple" },
+        { label: "Cost", value: "£106 per couple (paid)" },
         { label: "Booking Ref", value: "#5090900298 · PIN: 5901" },
         { label: "Status", value: "Paid & Confirmed", badge: "confirmed" }
       ]
@@ -1347,7 +1348,7 @@ const TRIP_DATA = {
       section: "Internal Flights",
       date: "19 January",
       route: ["JNB", "Sabi Sands"],
-      details: ["Federal Air 13:30 &middot; All 6", "Tickets confirmed at 2026 rates", "💷 £845 per couple return, ~£2,535 for six &middot; payable with the Leopard Hills balance (due 5 Dec 2026) &middot; covers 22 Jan too"],
+      details: ["Federal Air 13:30 &middot; All 6", "Tickets confirmed at 2026 rates", "💷 R9,230 per person each way, R110,760 for six return (~£820 per person) &middot; inside the Leopard Hills balance &middot; covers 22 Jan too"],
       status: "Confirmed",
       badge: "confirmed"
     },
@@ -1574,23 +1575,26 @@ const TRIP_DATA = {
   payments: [
     { date: "✅ 22 Feb 2026", description: "W-Collection Franschhoek — 50% deposit PAID (R14,391 / ~£665)" },
     { date: "✅ 2 Dec 2026", description: "W-Collection Franschhoek — balance PAID (R14,391 = £657.88 + £5 bank fee)" },
-    { date: "22 Nov 2026", description: "The Mora auto-charge (US$16,783)" },
-    { date: "5 Dec 2026", description: "Leopard Hills balance (~R321,552) + Federal Air — deposit confirmed, balance due" },
+    { date: "✅ 21 Nov 2026", description: "The Mora PAID (US$16,783.20 = £13,039.12)" },
+    { date: "✅ 24 Nov 2026", description: "Sediba balance PAID by Jax (£5,938.55)" },
+    { date: "5 Dec 2026", description: "Leopard Hills balance incl. Federal Air R433,758 (~£19,262) — invoice 4 Dec" },
     { date: "11 Dec 2026", description: "Last free cancellation for Franschhoek" },
     { date: "31 Dec 2026", description: "Winchester Hotel auto-charge (ZAR 94,560)" },
-    { date: "1 Jan 2027", description: "Last free cancellation for Winchester" },
-    { date: "TBC", description: "Sediba balance (ZAR 136,356) — confirm with Wayne" }
+    { date: "1 Jan 2027", description: "Last free cancellation for Winchester" }
   ],
 
   costs: [
-    { category: "Winchester Hotel", amount: "£1,443" },
-    { category: "L'Ermitage Villas", amount: "£444" },
-    { category: "Sediba Safari", amount: "£2,494" },
-    { category: "Leopard Hills", amount: "£6,070" },
+    { category: "Winchester Hotel", amount: "£1,400" },
+    { category: "L'Ermitage Villas", amount: "£441" },
+    { category: "Sediba Safari (incl. transfer from JNB)", amount: "£2,419" },
+    { category: "Leopard Hills (incl. Federal Air)", amount: "£7,637" },
     { category: "Radisson Blu (22 Jan)", amount: "£101" },
-    { category: "The Mora", amount: "£4,141" },
-    { category: "Flights & Transfers", amount: "£2,483" },
-    { category: "TOTAL PER COUPLE", amount: "£17,171", isTotal: true }
+    { category: "The Mora (incl. city tax + arrival minibus)", amount: "£4,462" },
+    { category: "Robben Island + La Colombe deposit", amount: "£142" },
+    { category: "Transfers (estimates)", amount: "£262" },
+    { category: "Internal flights", amount: "Collins £1,173 · Lakes/Simpsons £1,605" },
+    { category: "Joburg 2 Feb + airport transfer", amount: "Lakes/Simpsons £116" },
+    { category: "TOTAL PER COUPLE", amount: "Collins £18,037 · Lakes/Simpsons £18,585", isTotal: true }
   ]
 };
 
