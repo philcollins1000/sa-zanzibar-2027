@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="version" content="v39">
+<meta name="version" content="v40">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1176,7 +1176,7 @@ body {
 
 <div class="info-card">
   <h3>Cost Summary (per couple, excl. long-haul)</h3>
-  <p style="font-size:0.85em;opacity:0.8">Actual invoices and payments, 4 Dec 2026. Paid items are what was actually paid in sterling. Unpaid rand and dollar items at today&rsquo;s rate (R22.52 / US$1.30 to &pound;1). Collins internal flights updated 5 Dec: FlySafair at R22.52 until the card statement shows the sterling, and the Kenya Airways &pound;936.26 assumed refunded in full.</p>
+  <p style="font-size:0.85em;opacity:0.8">Actual invoices and payments, updated 17 Dec 2026. Paid items are what was actually paid in sterling. Unpaid rand and dollar items at R22.52 / US$1.30 to &pound;1. Internal flights now FlySafair for all six, net of the Kenya Airways refunds (Collins &pound;900.02 of &pound;936.26, Lakes &amp; Simpsons &pound;1,530.04 of &pound;2,560.44; the shortfall is under complaint). Lakes &amp; Simpsons FlySafair (R52,842.12) at R22.52 until Chris&rsquo;s card shows the sterling.</p>
   <div id="costs-container"></div>
 </div>
 
@@ -1261,7 +1261,7 @@ const TRIP_DATA = {
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hss" x1="0" y1="0" x2="0.5" y2="1"><stop offset="0%" stop-color="#1a4a1a"/><stop offset="100%" stop-color="#8b6914"/></linearGradient></defs><rect fill="url(#hss)" width="400" height="100"/><path d="M0 55 Q80 45 160 58 Q240 65 320 50 Q360 45 400 55 L400 100 L0 100Z" fill="#1a3a1a" opacity="0.4"/><g fill="#0d2a0d" opacity="0.3"><path d="M80 50 L83 20 L88 28 L92 5 L96 28 L101 20 L104 50Z"/><path d="M220 52 L222 28 L225 33 L228 18 L231 33 L234 28 L236 52Z"/><path d="M340 48 L342 25 L346 30 L349 15 L352 30 L356 25 L358 48Z"/></g></svg>`,
       details: [
         { label: "Suites", value: "3 x Luxury Suites" },
-        { label: "Cost", value: "£7,637 per couple incl. Federal Air (R171,382; deposit paid, balance R433,758 due now)" },
+        { label: "Cost", value: "£7,602 per couple incl. Federal Air (R171,382; paid in full, balance £19,157.48 on 17 Dec)" },
         { label: "Includes", value: "All meals, premium drinks, game drives, Federal Air flights" },
         { label: "Ref", value: "LH019197" },
         { label: "Status", value: "Deposit Confirmed", badge: "confirmed" },
@@ -1290,7 +1290,7 @@ const TRIP_DATA = {
       details: [
         { label: "Suites", value: "3 x Superior Junior Suite King, Ocean View" },
         { label: "Board", value: "Luxury All Inclusive" },
-        { label: "Cost", value: "£4,346 per couple (paid) + US$100 city tax at the hotel" },
+        { label: "Cost", value: "£4,402 per couple (paid) + US$100 city tax at the hotel" },
         { label: "Booking Ref", value: "#6932349660 · PIN: 6279 (one reservation for all 3 rooms)" },
         { label: "Arrival transfer", value: "Minibus for FA820 13:35, 23 Jan, all 6 · confirmed 14 Dec" },
         { label: "Departure transfers", value: "2 Feb: car for PW421 10:45 (Phil & Dawn), minibus for FA821 14:35 (L&S) · requested 14 Dec, times & cost awaited" },
@@ -1584,9 +1584,9 @@ const TRIP_DATA = {
   payments: [
     { date: "✅ 22 Feb 2026", description: "W-Collection Franschhoek — 50% deposit PAID (R14,391 / ~£665)" },
     { date: "✅ 2 Dec 2026", description: "W-Collection Franschhoek — balance PAID (R14,391 = £657.88 + £5 bank fee)" },
-    { date: "✅ 21 Nov 2026", description: "The Mora PAID (US$16,783.20 = £13,039.12)" },
+    { date: "✅ 21 Nov 2026", description: "The Mora PAID (US$16,783.20 = £13,204.74)" },
     { date: "✅ 24 Nov 2026", description: "Sediba balance PAID by Jax (£5,938.55)" },
-    { date: "5 Dec 2026", description: "Leopard Hills balance incl. Federal Air R433,758 (~£19,262) — invoice 4 Dec" },
+    { date: "✅ 17 Dec 2026", description: "Leopard Hills balance PAID incl. Federal Air R433,758 (£19,157.48)" },
     { date: "11 Dec 2026", description: "Last free cancellation for Franschhoek" },
     { date: "31 Dec 2026", description: "Winchester Hotel auto-charge (ZAR 94,560)" },
     { date: "1 Jan 2027", description: "Last free cancellation for Winchester" }
@@ -1596,14 +1596,14 @@ const TRIP_DATA = {
     { category: "Winchester Hotel", amount: "£1,400" },
     { category: "L'Ermitage Villas", amount: "£441" },
     { category: "Sediba Safari (incl. transfer from JNB)", amount: "£2,419" },
-    { category: "Leopard Hills (incl. Federal Air)", amount: "£7,637" },
+    { category: "Leopard Hills (incl. Federal Air)", amount: "£7,602" },
     { category: "Radisson Blu (22 Jan)", amount: "£101" },
-    { category: "The Mora (incl. city tax + arrival minibus)", amount: "£4,462" },
+    { category: "The Mora (incl. city tax + arrival minibus)", amount: "£4,517" },
     { category: "Robben Island + La Colombe deposit", amount: "£142" },
     { category: "Transfers (estimates)", amount: "£262" },
-    { category: "Internal flights", amount: "Collins £802 · Lakes/Simpsons £1,605" },
+    { category: "Internal flights", amount: "Collins £856 · Lakes/Simpsons £2,013" },
     { category: "Joburg 2 Feb + airport transfer", amount: "Lakes/Simpsons £116" },
-    { category: "TOTAL PER COUPLE", amount: "Collins £17,666 · Lakes/Simpsons £18,585", isTotal: true }
+    { category: "TOTAL PER COUPLE", amount: "Collins £17,740 · Lakes/Simpsons £19,013", isTotal: true }
   ]
 };
 
