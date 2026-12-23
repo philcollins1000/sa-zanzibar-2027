@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="version" content="v48">
+<meta name="version" content="v49">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -628,9 +628,10 @@ body {
     <div class="alert warning">Three couples arrive via different routes today.</div>
     <div class="section-header">Collins &mdash; Emirates via Birmingham and Dubai</div>
     <div class="timeline-item"><div class="timeline-time">5 Jan 13:45</div><div class="timeline-content"><div class="activity">Emirates EK040: Birmingham &rarr; Dubai <span class="badge confirmed">Ticketed</span></div><div class="notes">Departs BHX 13:45 (boarding closes 13:25), arrives DXB 00:50 on 6 Jan, A380. Business. Staff tickets via Paul. Phil BKNEV7 seat 25K, Dawn L8FIWF (seat to follow). Birmingham chosen over Heathrow for availability.</div></div></div>
-    <div class="timeline-item"><div class="timeline-time">TBC</div><div class="timeline-content"><div class="activity">Emirates: Dubai &rarr; Cape Town International <span class="badge tobook">To Book</span></div><div class="notes">Staff tickets via Paul. No availability showing on this leg yet. Arriving in Dubai on the 5th leaves three possible flights to Cape Town that get there the same day as the Lakes and Simpsons.</div></div></div>
-    <div class="timeline-item"><div class="timeline-time">+30m</div><div class="timeline-content"><div class="activity">Uber to Winchester Hotel</div><div class="notes">25&ndash;30 min drive to Sea Point.</div></div></div>
-    <div class="timeline-item"><div class="timeline-time">14:00</div><div class="timeline-content"><div class="activity">Check in <span class="badge confirmed">Confirmed</span></div><div class="notes">Ref 6932301370. King bed.</div></div></div>
+    <div class="timeline-item"><div class="timeline-time">6 Jan 09:10</div><div class="timeline-content"><div class="activity">Emirates EK770: Dubai &rarr; Cape Town (Dawn) <span class="badge confirmed">Ticketed</span></div><div class="notes">Wed 6 Jan. Departs DXB Terminal 3 at 09:10 (check-in opens 06:10, gate closes 20 min before), arrives CPT 16:45 the same day. Business, 2 bags. Staff ticket via Paul. Booking ref MH3BBS, e-ticket 176 2220466826.</div></div></div>
+    <div class="timeline-item"><div class="timeline-time">6 Jan</div><div class="timeline-content"><div class="activity">Emirates: Dubai &rarr; Cape Town (Phil) <span class="badge confirmed">Business, flight on the day</span></div><div class="notes">Phil will take the 03:50, the 09:10 with Dawn, or the departure about an hour after it, aiming to land at or about the same time as Dawn.</div></div></div>
+    <div class="timeline-item"><div class="timeline-time">+30m</div><div class="timeline-content"><div class="activity">Uber to Winchester Hotel (6 Jan)</div><div class="notes">25&ndash;30 min drive to Sea Point. Collins arrive a night before the others.</div></div></div>
+    <div class="timeline-item"><div class="timeline-time">14:00</div><div class="timeline-content"><div class="activity">Check in <span class="badge confirmed">Confirmed</span></div><div class="notes">Collins check in Wed 6 Jan on an extra night booked direct with the hotel: conf 309128783, R9,180 paid 23 Dec on Amex. Main booking ref 6932301370 runs from 7 Jan. King bed.</div></div></div>
     <div class="section-header">Lakes & Simpsons &mdash; Qatar via Doha &amp; JNB</div>
     <div class="timeline-item"><div class="timeline-time">03:55</div><div class="timeline-content"><div class="activity">Arrive OR Tambo (QR 1365) <span class="badge confirmed">Confirmed</span></div><div class="notes">Departed LHR 08:35 on 6 Jan. Terminal A.</div></div></div>
     <div class="timeline-item"><div class="timeline-time">08:10</div><div class="timeline-content"><div class="activity">SA 313: JNB &rarr; CPT <span class="badge confirmed">Confirmed</span></div><div class="notes">SAA Ref 7P2HPV. 2h 15m, Economy. Terminal B, check-in closes 07:30. Seats: Jax 14B, Chris 14C, John 14D, Linda 14E. 1 bag each, max 23kg.<br>E-tickets: Jax 083 2133553221, Chris 083 2133553220, John 083 2133553222, Linda 083 2133553219.</div></div></div>
@@ -1225,7 +1226,7 @@ body {
 
 <div class="info-card">
   <h3>Cost Summary (per couple, excl. long-haul)</h3>
-  <p style="font-size:0.85em;opacity:0.8">Actual invoices and payments, updated 17 Dec 2026. Paid items are what was actually paid in sterling. Unpaid rand and dollar items at R22.52 / US$1.30 to &pound;1. Internal flights now FlySafair for all six, net of the Kenya Airways refunds (Collins &pound;900.02 of &pound;936.26, Lakes &amp; Simpsons &pound;1,530.04 of &pound;2,560.44; the shortfall is under complaint). Lakes &amp; Simpsons FlySafair (R52,842.12) at R22.52 until Chris&rsquo;s card shows the sterling.</p>
+  <p style="font-size:0.85em;opacity:0.8">Actual invoices and payments, updated 23 Dec 2026 (Collins extra Winchester night R9,180 at R22.52, until the Amex statement shows the sterling). Paid items are what was actually paid in sterling. Unpaid rand and dollar items at R22.52 / US$1.30 to &pound;1. Internal flights now FlySafair for all six, net of the Kenya Airways refunds (Collins &pound;900.02 of &pound;936.26, Lakes &amp; Simpsons &pound;1,530.04 of &pound;2,560.44; the shortfall is under complaint). Lakes &amp; Simpsons FlySafair (R52,842.12) at R22.52 until Chris&rsquo;s card shows the sterling.</p>
   <div id="costs-container"></div>
 </div>
 
@@ -1265,12 +1266,13 @@ const TRIP_DATA = {
     {
       name: "The Winchester Hotel",
       location: "Cape Town · Sea Point",
-      dates: "7–11 January · 4 Nights · All 6",
+      dates: "7–11 January · 4 Nights · All 6 (Collins from 6 Jan)",
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hct" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a6b8a"/><stop offset="100%" stop-color="#1abc9c"/></linearGradient></defs><rect fill="url(#hct)" width="400" height="100"/><path d="M0 60 Q50 45 100 55 Q150 65 200 50 Q250 40 300 55 Q350 65 400 50 L400 100 L0 100Z" fill="#2c3e50" opacity="0.4"/><circle cx="350" cy="22" r="14" fill="#f39c12" opacity="0.5"/></svg>`,
       details: [
         { label: "Rooms", value: "3 x Loft Rooms (breakfast incl.)" },
         { label: "Cost", value: "£1,400 per couple (R31,520, charged 31 Dec, at today's rate)" },
         { label: "Booking Ref", value: "#6932301370 · PIN: 0490" },
+        { label: "Collins extra night", value: "Wed 6 Jan, 1 night, booked direct · Conf 309128783 · R9,180 incl. VAT, paid 23 Dec 2026 on Amex (~£408)" },
         { label: "Status", value: "Confirmed", badge: "confirmed" },
         { label: "Check-in", value: "14:00 · Check-out: 11:00" },
         { label: "Contact", value: "+27 21 434 2351", link: { type: "tel", href: "+27214342351" } }
@@ -1372,11 +1374,11 @@ const TRIP_DATA = {
     },
     {
       section: "Long-Haul Flights",
-      date: "5–7 January 2027",
+      date: "5–6 January 2027",
       route: ["BHX", "DXB", "CPT"],
-      details: ["Emirates &middot; Collins only", "Staff tickets via Paul", "EK040 BHX 13:45 &rarr; DXB 00:50 (6 Jan), 5 Jan, Business, ticketed: Phil BKNEV7 seat 25K, Dawn L8FIWF", "DXB&rarr;CPT still to book: no availability showing yet, three possible flights reach CPT the same day as the Lakes & Simpsons", "💷 BHX&rarr;DXB £1,286.56 for both (Phil AED 2,525 = £532.55, Dawn AED 3,575 = £754.01), paid to Paul 3 Dec 2026 at 4.741 AED to the £. DXB&rarr;CPT cost not yet known"],
-      status: "DXB&rarr;CPT To Book",
-      badge: "tobook"
+      details: ["Emirates &middot; Collins only", "Staff tickets via Paul", "EK040 BHX 13:45 &rarr; DXB 00:50 (6 Jan), 5 Jan, Business, ticketed: Phil BKNEV7 seat 25K, Dawn L8FIWF", "DXB&rarr;CPT 6 Jan, Business: Dawn EK770 09:10 &rarr; 16:45, ref MH3BBS, e-ticket 176 2220466826. Phil on the 03:50, the 09:10 or the departure about an hour later, decided on the day", "💷 BHX&rarr;DXB £1,286.56 for both (Phil AED 2,525 = £532.55, Dawn AED 3,575 = £754.01), paid to Paul 3 Dec 2026 at 4.741 AED to the £. DXB&rarr;CPT Dawn AED 4,365 (about £921 at 4.741), Phil to follow"],
+      status: "Booked",
+      badge: "confirmed"
     },
     {
       section: "Internal Flights",
@@ -1505,7 +1507,7 @@ const TRIP_DATA = {
     {
       section: "Hotels &amp; Lodges",
       name: "Winchester Hotel (NEWMARK)",
-      role: "Cape Town · 7–11 Jan",
+      role: "Cape Town · 7–11 Jan (Collins from 6 Jan)",
       links: [
         { icon: "📞", label: "+27 21 434 2351", href: "tel:+27214342351" },
         { icon: "✉️", label: "reservations@newmarkhotels.com", href: "mailto:reservations@newmarkhotels.com" }
@@ -1646,13 +1648,14 @@ const TRIP_DATA = {
     { date: "✅ 21 Nov 2026", description: "The Mora PAID (US$16,783.20 = £13,204.74)" },
     { date: "✅ 24 Nov 2026", description: "Sediba balance PAID by Jax (£5,938.55)" },
     { date: "✅ 17 Dec 2026", description: "Leopard Hills balance PAID incl. Federal Air R433,758 (£19,157.48)" },
+    { date: "✅ 23 Dec 2026", description: "Winchester extra night for Collins, 6 Jan, PAID R9,180 on Amex (conf 309128783)" },
     { date: "11 Dec 2026", description: "Last free cancellation for Franschhoek" },
     { date: "31 Dec 2026", description: "Winchester Hotel auto-charge (ZAR 94,560)" },
     { date: "1 Jan 2027", description: "Last free cancellation for Winchester" }
   ],
 
   costs: [
-    { category: "Winchester Hotel", amount: "£1,400" },
+    { category: "Winchester Hotel", amount: "Collins £1,808 (incl. extra night 6 Jan) · Lakes/Simpsons £1,400" },
     { category: "L'Ermitage Villas", amount: "£441" },
     { category: "Sediba Safari (incl. transfer from JNB)", amount: "£2,419" },
     { category: "Leopard Hills (incl. Federal Air)", amount: "£7,602" },
@@ -1662,7 +1665,7 @@ const TRIP_DATA = {
     { category: "Transfers (estimates)", amount: "£262" },
     { category: "Internal flights", amount: "Collins £856 · Lakes/Simpsons £2,013" },
     { category: "Joburg 2 Feb + airport transfer", amount: "Lakes/Simpsons £116" },
-    { category: "TOTAL PER COUPLE", amount: "Collins £17,740 · Lakes/Simpsons £19,013", isTotal: true }
+    { category: "TOTAL PER COUPLE", amount: "Collins £18,148 · Lakes/Simpsons £19,013", isTotal: true }
   ]
 };
 
