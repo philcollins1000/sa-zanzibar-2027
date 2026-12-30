@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="version" content="v64">
+<meta name="version" content="v65">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -629,6 +629,7 @@ body {
     <div class="alert warning">Three couples arrive via different routes today.</div>
     <div class="section-header">Collins &mdash; Emirates via Birmingham and Dubai</div>
     <div class="timeline-item"><div class="timeline-time">5 Jan 13:45</div><div class="timeline-content"><div class="activity">Emirates EK040: Birmingham &rarr; Dubai <span class="badge confirmed">Ticketed</span></div><div class="notes">Departs BHX 13:45 (boarding closes 13:25), arrives DXB 00:50 on 6 Jan, A380. Business. Staff tickets via Paul. Phil BKNEV7 seat 25K, Dawn L8FIWF (seat to follow). Birmingham chosen over Heathrow for availability.</div></div></div>
+    <div class="timeline-item"><div class="timeline-time">6 Jan ~01:00</div><div class="timeline-content"><div class="activity">Dubai International Hotel, Terminal 3 <span class="badge confirmed">Booked</span></div><div class="notes">Room inside the airport until Dawn's 09:10 (Phil may leave earlier for the 03:50). Conf <strong>1126155402</strong>, in Dawn's name. Deluxe Double, 7 to 12 hour stay, booked for 5 January.<br><strong>Stay in transit: do not go through immigration or customs.</strong> The hotel is in the Terminal 3 Departures area, above Duty Free. Entrances near gates B14, B18 and B22, and between A1 and A24. The hotel asks for a boarding pass for the onward flight, and allows cabin bags only.<br>📍 <a href="https://www.google.com/maps/search/?api=1&amp;query=Dubai+International+Hotel+Terminal+3+Dubai+Airport" target="_blank" style="color:var(--gold)">Open in Google Maps</a> &middot; <a href="https://www.dihdxb.ae/location" target="_blank" style="color:var(--gold)">Hotel's gate map</a><br>📞 <a href="tel:+97145052991" style="color:var(--gold)">+971 4 505 2991</a> &middot; WhatsApp <a href="https://wa.me/971547916000" target="_blank" style="color:var(--gold)">+971 54 791 6000</a></div></div></div>
     <div class="timeline-item"><div class="timeline-time">6 Jan 09:10</div><div class="timeline-content"><div class="activity">Emirates EK770: Dubai &rarr; Cape Town (Dawn) <span class="badge confirmed">Ticketed</span></div><div class="notes">Wed 6 Jan. Departs DXB Terminal 3 at 09:10 (check-in opens 06:10, gate closes 20 min before), arrives CPT 16:45 the same day. Business, 2 bags. Staff ticket via Paul. Booking ref MH3BBS, e-ticket 176 2220466826.</div></div></div>
     <div class="timeline-item"><div class="timeline-time">6 Jan</div><div class="timeline-content"><div class="activity">Emirates: Dubai &rarr; Cape Town (Phil) <span class="badge confirmed">Business, flight on the day</span></div><div class="notes">Phil will take the 03:50, the 09:10 with Dawn, or the departure about an hour after it, aiming to land at or about the same time as Dawn.</div></div></div>
     <div class="timeline-item"><div class="timeline-time">+30m</div><div class="timeline-content"><div class="activity">Uber to Winchester Hotel (6 Jan)</div><div class="notes">25&ndash;30 min drive to Sea Point. Collins arrive a night before the others.</div></div></div>
@@ -1280,6 +1281,21 @@ body {
 const TRIP_DATA = {
   hotels: [
     {
+      name: "Dubai International Hotel",
+      location: "Dubai Airport · Terminal 3",
+      dates: "Early hours of 6 January · Collins only",
+      svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hdxb" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#233870"/><stop offset="100%" stop-color="#c0843a"/></linearGradient></defs><rect fill="url(#hdxb)" width="400" height="100"/><path d="M0 100 V70 H60 V55 H90 V70 H150 V45 H165 V20 H170 V45 H185 V70 H250 V50 H285 V70 H400 V100Z" fill="#2c3e50" opacity="0.45"/></svg>`,
+      details: [
+        { label: "Room", value: "Deluxe Double, 7 to 12 hour stay" },
+        { label: "Booking Ref", value: "Conf 1126155402 (Dawn), booked for 5 January" },
+        { label: "Status", value: "Confirmed", badge: "confirmed" },
+        { label: "Where", value: "Departures area, above Duty Free. Near gates B14, B18, B22 and between A1 and A24" },
+        { label: "Map", value: `<a href="https://www.google.com/maps/search/?api=1&amp;query=Dubai+International+Hotel+Terminal+3+Dubai+Airport" target="_blank" style="color:var(--gold)">Google Maps</a> · <a href="https://www.dihdxb.ae/location" target="_blank" style="color:var(--gold)">Gate map</a>` },
+        { label: "Access", value: "Stay in transit, do not clear immigration. Onward boarding pass needed. Cabin bags only" },
+        { label: "Contact", value: "+971 4 505 2991", link: { type: "tel", href: "+97145052991" } }
+      ]
+    },
+    {
       name: "The Winchester Hotel",
       location: "Cape Town · Sea Point",
       dates: "7–11 January · 4 Nights · All 6 (Collins from 6 Jan)",
@@ -1517,6 +1533,17 @@ const TRIP_DATA = {
       links: [
         { icon: "📞", label: "+44 7973 183 684", href: "tel:+447973183684" },
         { icon: "✉️", label: "lindasimpson99@gmail.com", href: "mailto:lindasimpson99@gmail.com" }
+      ]
+    },
+    {
+      section: "Hotels &amp; Lodges",
+      name: "Dubai International Hotel",
+      role: "Dubai Airport Terminal 3 · early 6 Jan · Collins only · Conf 1126155402",
+      links: [
+        { icon: "📍", label: "Open in Google Maps", href: "https://www.google.com/maps/search/?api=1&query=Dubai+International+Hotel+Terminal+3+Dubai+Airport" },
+        { icon: "📞", label: "+971 4 505 2991", href: "tel:+97145052991" },
+        { icon: "💬", label: "WhatsApp +971 54 791 6000", href: "https://wa.me/971547916000" },
+        { icon: "✉️", label: "hotel@dihdxb.ae", href: "mailto:hotel@dihdxb.ae" }
       ]
     },
     {
