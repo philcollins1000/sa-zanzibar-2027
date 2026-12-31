@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="version" content="v65">
+<meta name="version" content="v66">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1243,7 +1243,7 @@ body {
 
 <div class="info-card">
   <h3>Cost Summary (per couple, excl. long-haul)</h3>
-  <p style="font-size:0.85em;opacity:0.8">Actual invoices and payments, updated 23 Dec 2026 (Collins extra Winchester night R9,180 at R22.52, until the Amex statement shows the sterling). Paid items are what was actually paid in sterling. Unpaid rand and dollar items at R22.52 / US$1.30 to &pound;1. Internal flights now FlySafair for all six, net of the Kenya Airways refunds (Collins &pound;900.02 of &pound;936.26, Lakes &amp; Simpsons &pound;1,530.04 of &pound;2,560.44; the shortfall is under complaint). Lakes &amp; Simpsons FlySafair (R52,842.12) at R22.52 until Chris&rsquo;s card shows the sterling.</p>
+  <p style="font-size:0.85em;opacity:0.8">Actual invoices and payments, updated 31 Dec 2026 (Winchester now paid: &pound;4,283.30 for the group, plus &pound;417.21 for the Collins extra night). Paid items are what was actually paid in sterling. Unpaid rand and dollar items at R22.52 / US$1.30 to &pound;1. Internal flights now FlySafair for all six, net of the Kenya Airways refunds (Collins &pound;900.02 of &pound;936.26, Lakes &amp; Simpsons &pound;1,530.04 of &pound;2,560.44; the shortfall is under complaint). Lakes &amp; Simpsons FlySafair (R52,842.12) at R22.52 until Chris&rsquo;s card shows the sterling.</p>
   <div id="costs-container"></div>
 </div>
 
@@ -1302,10 +1302,10 @@ const TRIP_DATA = {
       svg: `<svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="hct" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a6b8a"/><stop offset="100%" stop-color="#1abc9c"/></linearGradient></defs><rect fill="url(#hct)" width="400" height="100"/><path d="M0 60 Q50 45 100 55 Q150 65 200 50 Q250 40 300 55 Q350 65 400 50 L400 100 L0 100Z" fill="#2c3e50" opacity="0.4"/><circle cx="350" cy="22" r="14" fill="#f39c12" opacity="0.5"/></svg>`,
       details: [
         { label: "Rooms", value: "3 x Loft Rooms (breakfast incl.)" },
-        { label: "Cost", value: "£1,400 per couple (R31,520, charged 31 Dec, at today's rate)" },
+        { label: "Cost", value: "£1,428 per couple (£4,283.30 paid in total, R94,560)" },
         { label: "Booking Ref", value: "#6932301370 · PIN: 0490" },
-        { label: "Collins extra night", value: "Wed 6 Jan, 1 night, booked direct · Conf 309128783 · R9,180 incl. VAT, paid 23 Dec 2026 on Amex (~£408)" },
-        { label: "Status", value: "Confirmed", badge: "confirmed" },
+        { label: "Collins extra night", value: "Wed 6 Jan, 1 night, booked direct · Conf 309128783 · R9,180 incl. VAT, paid 23 Dec 2026 on Amex (£417.21)" },
+        { label: "Status", value: "Paid in full", badge: "confirmed" },
         { label: "Check-in", value: "14:00 · Check-out: 11:00" },
         { label: "Contact", value: "+27 21 434 2351", link: { type: "tel", href: "+27214342351" } }
       ]
@@ -1714,14 +1714,14 @@ const TRIP_DATA = {
     { date: "✅ 21 Nov 2026", description: "The Mora PAID (US$16,783.20 = £13,204.74)" },
     { date: "✅ 24 Nov 2026", description: "Sediba balance PAID by Jax (£5,938.55)" },
     { date: "✅ 17 Dec 2026", description: "Leopard Hills balance PAID incl. Federal Air R433,758 (£19,157.48)" },
-    { date: "✅ 23 Dec 2026", description: "Winchester extra night for Collins, 6 Jan, PAID R9,180 on Amex (conf 309128783)" },
+    { date: "✅ 23 Dec 2026", description: "Winchester extra night for Collins, 6 Jan, PAID R9,180 = £417.21 on Amex (conf 309128783)" },
+    { date: "✅ 29 Dec 2026", description: "Winchester Hotel balance PAID (R94,560 = £4,283.30)" },
     { date: "11 Dec 2026", description: "Last free cancellation for Franschhoek" },
-    { date: "31 Dec 2026", description: "Winchester Hotel auto-charge (ZAR 94,560)" },
     { date: "1 Jan 2027", description: "Last free cancellation for Winchester" }
   ],
 
   costs: [
-    { category: "Winchester Hotel", amount: "Collins £1,808 (incl. extra night 6 Jan) · Lakes/Simpsons £1,400" },
+    { category: "Winchester Hotel", amount: "Collins £1,845 (incl. extra night 6 Jan) · Lakes/Simpsons £1,428" },
     { category: "L'Ermitage Villas", amount: "£441" },
     { category: "Sediba Safari (incl. transfer from JNB)", amount: "£2,419" },
     { category: "Leopard Hills (incl. Federal Air)", amount: "£7,602" },
@@ -1731,7 +1731,7 @@ const TRIP_DATA = {
     { category: "Transfers (estimates)", amount: "£262" },
     { category: "Internal flights", amount: "Collins £856 · Lakes/Simpsons £2,013" },
     { category: "Joburg 2 Feb + airport transfer", amount: "Lakes/Simpsons £116" },
-    { category: "TOTAL PER COUPLE", amount: "Collins £18,148 · Lakes/Simpsons £19,013", isTotal: true }
+    { category: "TOTAL PER COUPLE", amount: "Collins £18,185 · Lakes/Simpsons £19,041", isTotal: true }
   ]
 };
 
